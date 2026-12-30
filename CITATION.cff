@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the MATLAB toolbox paper."
+type: software
+title: "analysis-rcs: a Python port of Analysis-rcs-data for Summit RC+S recordings"
+license: MIT
+repository-code: "https://github.com/MDFahimAnjum/analysis-rcs"
+url: "https://github.com/MDFahimAnjum/analysis-rcs"
+authors:
+  - given-names: Md Fahim
+    family-names: Anjum
+    orcid: "https://orcid.org/0000-0001-7981-4135"

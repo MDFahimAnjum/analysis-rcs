@@ -1,0 +1,6 @@
+include LICENSE README.md CITATION.cff environment.yml requirements.txt
+recursive-include tests *
+recursive-include tools *
+global-exclude *.py[cod]
+global-exclude __pycache__
+global-exclude .pytest_cache
