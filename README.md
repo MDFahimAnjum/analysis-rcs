@@ -1,6 +1,6 @@
 # analysis_rcs
 
-Python port of MATLAB `Analysis-rcs-data` (`ProcessRCS` + `createCombinedTable`) for Summit RC+S Device JSON.
+Python port of MATLAB [Analysis-rcs-data](https://github.com/openmind-consortium/Analysis-rcs-data) for Summit RC+S Device.
 
 It loads one `DeviceNPC*` folder into pandas tables: time domain, accelerometer, power, FFT, adaptive, plus EventLog, StimLog, DeviceSettings stim, and detector / adaptive-stim settings. Timing matches MATLAB (including colon arithmetic used for `DerivedTime`).
 
@@ -34,10 +34,15 @@ Timed on Windows with MATLAB R2021b and Python 3.11. Each time is `ProcessRCS` p
 Python is faster on short recordings. On the long recordings, which hold most of the samples, the two implementations took about the same total time. Python was slower on 32 of the 114 folders, all of them in the larger groups.
 
 ## Install
+Python 3.11+, with numpy, pandas, pyarrow, and h5py. pytest is for tests.
 
-Python 3.11+, with numpy, pandas, pyarrow, and h5py. pytest is for tests. This package is not on PyPI yet. Install it from the repository.
+### PyPI (recommended)
 
-### Conda (recommended)
+ ```text
+ pip install analysis-rcs
+ ```
+
+### Conda
 
 From the repository root:
 
@@ -55,7 +60,7 @@ If the env already exists and you only need to refresh packages:
 conda env update -f environment.yml --prune
 ```
 
-### Pip only
+or
 
 ```text
 python -m venv .venv
